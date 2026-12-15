@@ -13,6 +13,6 @@
 - Root directory: `nearserve-web`
 - Build command: `npm run build`
 - Output directory: `dist`
-- Environment variable: `VITE_API_URL`, set to the deployed backend URL ending in `/api`
+- Environment variable: `VITE_API_URL`, set to the deployed backend URL. The app adds `/api` when it is omitted.
 
 `vercel.json` rewrites nested React Router routes to the SPA entry point.
