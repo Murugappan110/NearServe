@@ -24,9 +24,6 @@ try {
     process.exit(1);
   });
 } catch (error) {
-  const message = error instanceof Error && error.message.startsWith('MONGODB_URI is missing')
-    ? error.message
-    : 'MongoDB connection failed. Check MONGODB_URI and Atlas network access.';
-  console.error(message);
+  console.error('MongoDB connection failed:', error.message);
   process.exit(1);
 }
